@@ -34,7 +34,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="py-20 bg-muted">
+    <section id="services" className="py-20 bg-gradient-services relative overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-4">
@@ -50,7 +50,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-card rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1"
+              className="glass-card rounded-3xl p-8 hover:shadow-xl transition-all hover:-translate-y-1"
             >
               <div className="w-16 h-16 bg-gradient-hero rounded-2xl flex items-center justify-center mb-6">
                 <service.icon className="h-8 w-8 text-primary-foreground" />
