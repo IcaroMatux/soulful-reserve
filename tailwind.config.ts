@@ -55,6 +55,7 @@ export default {
       backgroundImage: {
         "gradient-hero": "var(--gradient-hero)",
         "gradient-card": "var(--gradient-card)",
+        "gradient-services": "var(--gradient-services)",
       },
       boxShadow: {
         "sm": "var(--shadow-sm)",
