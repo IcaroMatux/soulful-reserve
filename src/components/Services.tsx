@@ -34,7 +34,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="py-20 bg-gradient-services relative overflow-hidden">
+    <section id="services" className="py-20 relative overflow-hidden" style={{ backgroundColor: '#FFF5E5' }}>
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-4">
